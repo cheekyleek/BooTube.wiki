@@ -81,3 +81,5 @@
 
 - for video content path, are we using AWS?
 - if using AWS, can we store thumbnail data with video?
+- what to do about subscribers and streams?
+- any missing / incorrect associations or indexes?
