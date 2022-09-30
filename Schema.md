@@ -76,6 +76,27 @@
 * ```belongs_to video```
 * ```belongs to comment```
 
+## **```dislikes```**
+
+| **column name**       | **data type** | **details**                    |
+|-----------------------|---------------|--------------------------------|
+| ```id```              | integer       | not null, primary key          |
+| ```comment_id```      | integer       | not null, indexed, foreign key |
+| ```video_id```        | integer       | not null, indexed, foreign key |
+| ```disliker_id```     | integer       | not null, indexed, foreign key |
+| ```created_at```      | datetime      | not null                       |
+| ```updated_at```      | datetime      | not null                       |
+
+* ```disliker_id``` references ```users```
+* ```comment_id``` references ```comments```
+* ```video_id``` references ```videos```
+& index on ```disliker_id```
+* index on ```commenter_id```
+* index on ```video_id```
+* ```belongs_to disliker```
+* ```belongs_to video```
+* ```belongs to comment```
+
 -------------------------------------------------------------------------
 ## questions:
 
@@ -83,3 +104,4 @@
 - if using AWS, can we store thumbnail data with video?
 - what to do about subscribers and streams?
 - any missing / incorrect associations or indexes?
+- is having dislikes too much of a stretch?
