@@ -75,3 +75,6 @@
 * ```belongs_to liker```
 * ```belongs_to video```
 * ```belongs to comment```
+
+- for video content path, are we using AWS?
+- if using AWS, can we store thumbnail data with video?
