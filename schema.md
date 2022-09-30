@@ -77,5 +77,7 @@
 * ```belongs to comment```
 
 -------------------------------------------------------------------------
+## questions:
+
 - for video content path, are we using AWS?
 - if using AWS, can we store thumbnail data with video?
