@@ -27,8 +27,8 @@
 | ```id```              | integer       | not null, primary key          |
 | ```title```           | string        | not null                       |
 | ```uploader_id```     | integer       | not null, indexed, foreign key |
-| ```thumbnail_path```  | string        | not null, unique, ???          |  <-- bundle with content?
-| ```content_path```    | string        | not null, unique, ???          |  <-- AWS?
+| ```thumbnail_path``` ?| string        | not null, unique,              |  <-- bundle with content?
+| ```content_path```   ?| string        | not null, unique               |  <-- AWS?
 | ```created_at```      | datetime      | not null                       |
 | ```updated_at```      | datetime      | not null                       |
 
