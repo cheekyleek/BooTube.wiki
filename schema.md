@@ -34,5 +34,44 @@
 
 * ```uploader_id``` references ```users```
 * index on ```uploader_id```
-* index on ```session_token, unique: true```
+* ```has_many comments```
 * ```belongs_to uploader```
+
+## **```comments```**
+
+| **column name**       | **data type** | **details**                    |
+|-----------------------|---------------|--------------------------------|
+| ```id```              | integer       | not null, primary key          |
+| ```body```            | text          | not null                       |
+| ```commenter_id```    | integer       | not null, indexed, foreign key |
+| ```video_id```        | integer       | not null, indexed, foreign key |
+| ```created_at```      | datetime      | not null                       |
+| ```updated_at```      | datetime      | not null                       |
+
+* ```commenter_id``` references ```users```
+* ```video_id``` references ```videos```
+* index on ```commenter_id```
+* index on ```video_id```
+* ```belongs_to commenter```
+* ```belongs_to video```
+
+## **```likes```**
+
+| **column name**       | **data type** | **details**                    |
+|-----------------------|---------------|--------------------------------|
+| ```id```              | integer       | not null, primary key          |
+| ```comment_id```      | integer       | not null, indexed, foreign key |
+| ```video_id```        | integer       | not null, indexed, foreign key |
+| ```liker_id```        | integer       | not null, indexed, foreign key |
+| ```created_at```      | datetime      | not null                       |
+| ```updated_at```      | datetime      | not null                       |
+
+* ```liker_id``` references ```users```
+* ```comment_id``` references ```comments```
+* ```video_id``` references ```videos```
+& index on ```liker_id```
+* index on ```commenter_id```
+* index on ```video_id```
+* ```belongs_to liker```
+* ```belongs_to video```
+* ```belongs to comment```
