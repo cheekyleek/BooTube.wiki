@@ -4,7 +4,7 @@
     videos: {
       1: {
         id: 1,
-        title: "State Your Business"
+        title: "State Your Business",
         description: "this is a video about me trying not to mess up my state",
         uploaderId: 4
       },
