@@ -56,46 +56,40 @@
 * ```belongs_to commenter```
 * ```belongs_to video```
 
-## **```likes```**
+## **```video_feelings```**
+
+| **column name**       | **data type** | **details**                    |
+|-----------------------|---------------|--------------------------------|
+| ```id```              | integer       | not null, primary key          |
+| ```video_id```        | integer       | not null, indexed, foreign key |
+| ```feeler_id```       | integer       | not null, indexed, foreign key |
+| ```is_like```         | boolean       | not null                       |
+| ```created_at```      | datetime      | not null                       |
+| ```updated_at```      | datetime      | not null                       |
+
+* ```feeler_id``` references ```users```
+* ```video_id``` references ```videos```
+& index on ```feeler_id```
+* index on ```video_id```
+* ```belongs_to feeler```
+* ```belongs_to video```
+
+## **```comment_feelings```**
 
 | **column name**       | **data type** | **details**                    |
 |-----------------------|---------------|--------------------------------|
 | ```id```              | integer       | not null, primary key          |
 | ```comment_id```      | integer       | not null, indexed, foreign key |
-| ```video_id```        | integer       | not null, indexed, foreign key |
-| ```liker_id```        | integer       | not null, indexed, foreign key |
+| ```feeler_id```       | integer       | not null, indexed, foreign key |
+| ```is_like```         | boolean       | not null                       |
 | ```created_at```      | datetime      | not null                       |
 | ```updated_at```      | datetime      | not null                       |
 
-* ```liker_id``` references ```users```
+* ```feeler_id``` references ```users```
 * ```comment_id``` references ```comments```
-* ```video_id``` references ```videos```
-& index on ```liker_id```
+& index on ```feeler_id```
 * index on ```commenter_id```
-* index on ```video_id```
-* ```belongs_to liker```
-* ```belongs_to video```
-* ```belongs to comment```
-
-## **```dislikes```**
-
-| **column name**       | **data type** | **details**                    |
-|-----------------------|---------------|--------------------------------|
-| ```id```              | integer       | not null, primary key          |
-| ```comment_id```      | integer       | not null, indexed, foreign key |
-| ```video_id```        | integer       | not null, indexed, foreign key |
-| ```disliker_id```     | integer       | not null, indexed, foreign key |
-| ```created_at```      | datetime      | not null                       |
-| ```updated_at```      | datetime      | not null                       |
-
-* ```disliker_id``` references ```users```
-* ```comment_id``` references ```comments```
-* ```video_id``` references ```videos```
-& index on ```disliker_id```
-* index on ```commenter_id```
-* index on ```video_id```
-* ```belongs_to disliker```
-* ```belongs_to video```
+* ```belongs_to feeler```
 * ```belongs to comment```
 
 -------------------------------------------------------------------------
@@ -105,4 +99,4 @@
 - if using AWS, can we store thumbnail data with video?
 - what to do about subscribers and streams?
 - any missing / incorrect associations or indexes?
-- is having dislikes too much of a stretch?
+- is having booleans on feelings to determine like/dislike better than splitting feelings into separate like/dislike properties?
