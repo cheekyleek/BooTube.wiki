@@ -30,13 +30,17 @@
 | ```description```     | string        |                                |
 | ```thumbnail_path``` ?| string        | not null, unique,              |  <-- bundle with content?
 | ```content_path```   ?| string        | not null, unique               |  <-- AWS?
+| ```viewer_id```       | integer       | not null, indexed, foreign key |
 | ```created_at```      | datetime      | not null                       |
 | ```updated_at```      | datetime      | not null                       |
 
 * ```uploader_id``` references ```users```
 * index on ```uploader_id```
+* index on ```viewer_id```
 * ```has_many comments```
+* ```has_many viewers```
 * ```belongs_to uploader```
+* ```belongs_to viewer```
 
 ## **```comments```**
 
