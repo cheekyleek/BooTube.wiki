@@ -33,7 +33,3 @@
    - ```PATCH /api/comments/:commentId/feelings/:feelingsId``` - edit a feeling for a comment
    - ```DELETE /api/videos/:videoId/feelings/feelingsId``` - delete a feeling for a video
    - ```DELETE /api/comments/:commentId/feelings.feelingsId``` - delete a feeling for a comment
-
-
-Footer
-Â© 2022 GitHub, Inc.
