@@ -1,5 +1,5 @@
 ```/```
-+ Top NavBar
++ ```Top NavBar```
 
   + LeftNav button
   + Home button
@@ -10,23 +10,23 @@
   + User icon / Log In button
 
 
-+ Left NavBar
++ ```Left NavBar```
 
   + Home button
   + Explore button
   + Subscriptions button
   + User Library button
 
-+ Left PopOutNavBar
++ ```Left PopOutNavBar```
 
   + same as Left NavBar plus:
-  + SubscriptionsIndex
-  + Settings button
-  + Report History button
-  + Help button
-  + Send feedback button
+    + ```SubscriptionsIndex```
+    + Settings button
+    + Report History button
+    + Help button
+    + Send feedback button
 
-+ Main
++ ```Main```
 
-  + VideoIndex
-    + VideoIndexItem
+  + ```VideoIndex```
+    + ```VideoIndexItem```
