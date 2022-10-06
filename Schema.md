@@ -28,8 +28,6 @@
 | ```title```           | string        | not null                       |
 | ```uploader_id```     | integer       | not null, indexed, foreign key |
 | ```description```     | string        |                                |
-| ```thumbnail_path``` ?| string        | not null, unique,              |  <-- bundle with content?
-| ```content_path```   ?| string        | not null, unique               |  <-- AWS?
 | ```viewer_id```       | integer       | not null, indexed, foreign key |
 | ```created_at```      | datetime      | not null                       |
 | ```updated_at```      | datetime      | not null                       |
@@ -99,8 +97,5 @@
 -------------------------------------------------------------------------
 ## questions:
 
-- for video content path, are we using AWS?
-- if using AWS, can we store thumbnail data with video?
 - what to do about subscribers and streams?
 - any missing / incorrect associations or indexes?
-- is having booleans on feelings to determine like/dislike better than splitting feelings into separate like/dislike properties?
