@@ -1,6 +1,6 @@
 Welcome to the YourTube wiki!
 
-# BooTube Proposal
+# BooTube Design Docs
 
 [YourTube Heroku]() (this link doesn't work yet 😢 )
 
