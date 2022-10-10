@@ -15,10 +15,10 @@
 * index on ```username, unique: true```
 * index on ```email, unique: true```
 * index on ```session_token, unique: true```
-* has_many ```uploaded_videos```
-* has_many ```subscribers```
+* has_many ```videos```
 * has_many ```comments```
 * has_many ```likes```
+* has_many ```subscribers``` *BONUS*
 
 ## **```videos```**
 
@@ -26,8 +26,8 @@
 |-----------------------|---------------|--------------------------------|
 | ```id```              | integer       | not null, primary key          |
 | ```title```           | string        | not null                       |
-| ```uploader_id```     | integer       | not null, indexed, foreign key |
 | ```description```     | string        |                                |
+| ```uploader_id```     | integer       | not null, indexed, foreign key |
 | ```viewer_id```       | integer       | not null, indexed, foreign key |
 | ```created_at```      | datetime      | not null                       |
 | ```updated_at```      | datetime      | not null                       |
@@ -36,7 +36,7 @@
 * index on ```uploader_id```
 * index on ```viewer_id```
 * ```has_many comments```
-* ```has_many viewers```
+* ```has_many views```
 * ```belongs_to uploader```
 * ```belongs_to viewer```
 
